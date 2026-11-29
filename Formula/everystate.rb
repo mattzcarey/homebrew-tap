@@ -1,28 +1,28 @@
 class Everystate < Formula
   desc "TLA+ model checker with a TLC-compatible command-line"
   homepage "https://github.com/mattzcarey/everystate"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.1/everystate-darwin-arm64.tar.gz"
-      sha256 "05936480d491bc3f9d0a5f058d0625950c70b8bb24021721b3ac6c8beb130221"
+      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.2/everystate-darwin-arm64.tar.gz"
+      sha256 "9e8be01eb94b926ee52e30db17c38bf9af74148e1fabb8dc97913e8500277937"
     end
     on_intel do
-      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.1/everystate-darwin-x64.tar.gz"
-      sha256 "13b46ae67d4ecf613bfec4b42436afa4af340447a686a5f6d8599c2623f42774"
+      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.2/everystate-darwin-x64.tar.gz"
+      sha256 "e8737148b168b3a632cc63c4f12019c91d4413beab9110fdeeb4b3b49d19ed9f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.1/everystate-linux-arm64.tar.gz"
-      sha256 "18b1802546d2816156f6100c4582e4154bd34e6cf5499045a665f29c6de1f86b"
+      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.2/everystate-linux-arm64.tar.gz"
+      sha256 "f8b6caf3cf54a403d28b736fadc0c37669d2d464cdce6c264700e53ce0c823ca"
     end
     on_intel do
-      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.1/everystate-linux-x64.tar.gz"
-      sha256 "347c5381c3eb1cb62b788ffa90c562ccd9a6b1df3f3f40e725db6c7b80bd5d68"
+      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.2/everystate-linux-x64.tar.gz"
+      sha256 "3235228424c786aff28896a7c96f3ffb3656394f67a0a0b563d59b0a5a0570a5"
     end
   end
 
