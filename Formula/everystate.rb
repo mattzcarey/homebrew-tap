@@ -5,23 +5,23 @@ class Everystate < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.11/everystate-darwin-arm64.tar.gz"
-      sha256 "1edffffbd1c8f13681ac89d3d8d1a2c7041c2fb9d3a14fd0704490fe646de0f4"
+      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.12/everystate-darwin-arm64.tar.gz"
+      sha256 "9cc917ad19df23575dd419dd0464e829daccf402b7f0738b4268e8b853ea3044"
     end
     on_intel do
-      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.11/everystate-darwin-x64.tar.gz"
-      sha256 "470f13609e6b89716bd72248388c04770683e3fc3b62a91cc0ff3f0fd77d4bac"
+      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.12/everystate-darwin-x64.tar.gz"
+      sha256 "6287b2f4cdad065ee08dca38f306860d861295671a2ba15527103b34367d6bf4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.11/everystate-linux-arm64.tar.gz"
-      sha256 "3cb91e2fd938043c5e9df2e611dad348302954aeb7cfe9009d596529b545e8fa"
+      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.12/everystate-linux-arm64.tar.gz"
+      sha256 "9315d21e45ee131f6e49b9ab95efa9aa099189cbc63d3957d6e98463b548c1a2"
     end
     on_intel do
-      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.11/everystate-linux-x64.tar.gz"
-      sha256 "8483cfdd43670723e1870e1354e56918933f12099a33d9c73d5ba1421383cdd5"
+      url "https://github.com/mattzcarey/everystate/releases/download/v0.4.12/everystate-linux-x64.tar.gz"
+      sha256 "31bbdb3ccccd7da2bcdcd1c2c76cce58bbf68b64ffe33a5deaa34c038f0795e1"
     end
   end
 
